@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-20 11:44:21_  ·  branch: `claude/dreamy-meitner-10dvmu`
+_Updated: 2026-12-20 12:03:54_  ·  branch: `claude/dreamy-meitner-10dvmu`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+a14ac2c chore: update auto-saved session state
 22d2d67 chore: update auto-saved session state
 9515933 chore: update auto-saved session state
 9d11569 chore: update auto-saved session state
@@ -22,7 +23,6 @@ f3fc3de chore: add auto-saved session state
 35b7103 release: v1.0.8 — Windows build restored after Tailwind regression
 a72857c Merge pull request #122 from jaiprasad04/main
 061c1c8 tailwind version fixed
-84ca594 README: add AI-Youtube-Shorts-Generator to Related projects as Opus Clip alternative
 ```
 
 ## Resume
